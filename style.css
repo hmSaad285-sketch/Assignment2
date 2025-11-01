@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 8px 40px;
+    gap: 16px;
+
+}
+nav img{
+    height: 50px;
+    object-fit: contain;
+}
+
+nav a{
+    text-decoration: none;
+    margin: 0 12px;
+    color: black;
+}
+nav button{
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid gainsboro;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+nav button#login{
+    background-color: #8a48e6 !important;
+    color: white;
+    border: none;
+}
+.buttons {
+    margin-left: -5px;
+    
+}
